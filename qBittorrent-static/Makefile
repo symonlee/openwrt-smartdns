@@ -48,7 +48,7 @@ define Download/qbittorrent
   URL:=https://github.com/userdocs/qbittorrent-nox-static/releases/download/release-$(DL_VERSION)
   URL_FILE:=$(PKG_ARCH)-qbittorrent-nox
   FILE:=$(PKG_ARCH)-qbittorrent-nox-$(DL_VERSION)
-  HASH:=925bff75e0e8469410a477e7fc7f5efccd758c600a3bf5718de57fda67bd9667
+  HASH:=35ffb504f6a9de7ad16e44b6d808dbb9756cf812f8093d03f6fe4e64a1c0bef8
 endef
 
 define Build/Compile
