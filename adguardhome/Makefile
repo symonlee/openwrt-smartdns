@@ -10,7 +10,7 @@ include $(TOPDIR)/rules.mk
 
 PKG_NAME:=adguardhome
 PROJECT_NAME:=AdGuardHome
-PKG_VERSION:=1.1.0-b.1
+PKG_VERSION:=1.1.0-b.2
 PKG_RELEASE:=1
 
 include $(INCLUDE_DIR)/package.mk
@@ -65,7 +65,7 @@ PKG_SOURCE_URL:=https://github.com/AdguardTeam/AdGuardHome/releases/download/v$(
 
 UNTAR_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)/$(PKG_NAME)-extract/$(PKG_ARCH_ADGUARDHOME)
 
-PKG_HASH:=c7784ddfdea154bc8b0b4fede4d0594f2a31e35fbb8c0e97759216d13ecf5568
+PKG_HASH:=a415420daa8cbe257e17a62a880cdd6fda9fd40cfae8a04a897dffc53f1d4c9e
 
 define Build/Prepare
 	mkdir -vp $(UNTAR_DIR)
