@@ -36,7 +36,7 @@ start_service() {
 }
 
 service_triggers() {
-	procd_add_reload_trigger 'adguardhome'
+	procd_add_reload_trigger adguardhome
 
 	if [ -n "$adguardhome_boot" ]; then
     # Wait for interfaces to be up before starting AdGuard Home for real.
