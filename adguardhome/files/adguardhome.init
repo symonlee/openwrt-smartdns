@@ -1,13 +1,12 @@
 #!/bin/sh /etc/rc.common
 
-PROG=/usr/bin/adguardhome
-
-USE_PROCD=1
-
 # matches dnsmasq
 START=19
 # stops before networking stops
 STOP=89
+
+PROG=/usr/bin/AdGuardHome
+USE_PROCD=1
 
 boot() {
   adguardhome_boot=1
