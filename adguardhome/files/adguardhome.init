@@ -42,7 +42,7 @@ start_service() {
 		'user:string:adguardhome' \
 		'verbose:bool:0' \
 		'workdir:string' \
-		'work_dir:string:/var/lib/adguardhome'
+		'work_dir:string:/var/adguardhome'
 
 	[ "$enabled" = "1" ] || { return 1; }
 
