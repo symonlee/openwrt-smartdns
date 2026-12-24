@@ -7,8 +7,8 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=qBittorrent-static
-PKG_VERSION:=5.3.1
-DL_VERSION:=5.3.1_v2.1.3
+PKG_VERSION:=5.3.2
+DL_VERSION:=5.3.2_v2.1.3
 PKG_RELEASE=1
 
 STRIP:=true
@@ -48,7 +48,7 @@ define Download/qbittorrent
   URL:=https://github.com/userdocs/qbittorrent-nox-static/releases/download/release-$(DL_VERSION)
   URL_FILE:=$(PKG_ARCH)-qbittorrent-nox
   FILE:=$(PKG_ARCH)-qbittorrent-nox-$(DL_VERSION)
-  HASH:=49e6c3b60b5a6235c1d149d9a56ce0a0c2e34f9a6603cfa60b5ac71eb2cc3ad2
+  HASH:=d514703a8ffb6a66175a357cda8428861da5e01191b64383b751f50be550058d
 endef
 
 define Build/Compile
