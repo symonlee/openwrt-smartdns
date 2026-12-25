@@ -71,9 +71,9 @@ endef
 
 define Download/smartdns-webui
   PROTO:=git
-  URL:=https://github.com/pymumu/smartdns-webui.git
-  SOURCE_DATE:=2026-12-13
-  SOURCE_VERSION:=aff26435ba4532a59e3daf0702c8b470330f4e2f
+  URL:=https://github.com/PikuZheng/smartdns-webui.git
+  SOURCE_DATE:=2026-12-25
+  SOURCE_VERSION:=001d2dc8d212369920286087b69425a9457028ec
   MIRROR_HASH:=skip
   SUBDIR:=smartdns-webui-$$$$(subst -,.,$$$$(SOURCE_DATE))~$$$$(call version_abbrev,$$$$(SOURCE_VERSION))
   FILE:=$$(SUBDIR).tar.zst
