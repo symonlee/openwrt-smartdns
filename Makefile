@@ -9,7 +9,7 @@ PKG_VERSION:=2026.12.26
 PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
-PKG_SOURCE_URL:=https://github.com/pymumu/smartdns.git
+PKG_SOURCE_URL:=https://github.com/smartdns/smartdns.git
 PKG_SOURCE_VERSION:=731f3c1e995efbe18aa6af218a87e2ee2aa65ffa
 PKG_MIRROR_HASH:=skip
 
@@ -71,7 +71,7 @@ endef
 
 define Download/smartdns-webui
   PROTO:=git
-  URL:=https://github.com/PikuZheng/smartdns-webui.git
+  URL:=https://github.com/smartdns/smartdns-webui.git
   SOURCE_DATE:=2026-12-26
   SOURCE_VERSION:=67605469753e20aec4aab355e69e8b8d9398c9b9
   MIRROR_HASH:=skip
