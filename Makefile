@@ -5,12 +5,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=smartdns
-PKG_VERSION:=2026.12.26
+PKG_VERSION:=2026.12.28
 PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://github.com/smartdns/smartdns.git
-PKG_SOURCE_VERSION:=731f3c1e995efbe18aa6af218a87e2ee2aa65ffa
+PKG_SOURCE_VERSION:=29493df3c62b15b88cee39a4da8716ea59fa2be7
 PKG_MIRROR_HASH:=skip
 
 PKG_MAINTAINER:=Nick Peng <pymumu@gmail.com>
@@ -71,9 +71,9 @@ endef
 
 define Download/smartdns-webui
   PROTO:=git
-  URL:=https://github.com/smartdns/smartdns-webui.git
-  SOURCE_DATE:=2026-12-26
-  SOURCE_VERSION:=67605469753e20aec4aab355e69e8b8d9398c9b9
+  URL:=https://github.com/PikuZheng/smartdns-webui.git
+  SOURCE_DATE:=2026-12-25
+  SOURCE_VERSION:=001d2dc8d212369920286087b69425a9457028ec
   MIRROR_HASH:=skip
   SUBDIR:=smartdns-webui-$$$$(subst -,.,$$$$(SOURCE_DATE))~$$$$(call version_abbrev,$$$$(SOURCE_VERSION))
   FILE:=$$(SUBDIR).tar.zst
