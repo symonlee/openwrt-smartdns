@@ -10,7 +10,7 @@ PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://github.com/smartdns/smartdns.git
-PKG_SOURCE_VERSION:=323aaaab8c5e8d5ee25d12014a790d0c6fc43f5d
+PKG_SOURCE_VERSION:=24d600df01a08f74c6764070097cebb8903bba9a
 PKG_MIRROR_HASH:=skip
 
 PKG_MAINTAINER:=Nick Peng <pymumu@gmail.com>
