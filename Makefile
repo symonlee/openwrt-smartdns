@@ -5,12 +5,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=smartdns
-PKG_VERSION:=2026.12.30
+PKG_VERSION:=2026.12.31
 PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://github.com/smartdns/smartdns.git
-PKG_SOURCE_VERSION:=f63f22d8d9c534455e49e6317c3c98667ee770a0
+PKG_SOURCE_VERSION:=323aaaab8c5e8d5ee25d12014a790d0c6fc43f5d
 PKG_MIRROR_HASH:=skip
 
 PKG_MAINTAINER:=Nick Peng <pymumu@gmail.com>
